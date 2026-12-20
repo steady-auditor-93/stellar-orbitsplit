@@ -1,0 +1,49 @@
+{
+  "network": "stellar-testnet",
+  "tx_hash": "9acdbe38ccf36902138e445f923abb889b4262b6209df58e8ffe4b20f4f4b572",
+  "ledger": 6346227,
+  "source": "GBKC7LR6FRUCWHFEMFG5VGKXPHARE2EIFD67FEYKTP5OFEEKRIAP3NKR",
+  "memo": "OrbitSplit demo",
+  "fee_stroops": 300,
+  "verified": true,
+  "total_xlm": "100",
+  "mode": "weighted",
+  "shares": [
+    {
+      "name": "Alice",
+      "address": "GA4QQZBOPGBC6O5Y3PLFM7J6QQ6S2DDJGVMO3GW2K75XBVKDCRHIIBOE",
+      "weight": 2,
+      "amount_xlm": "50",
+      "stroops": 500000000,
+      "balance_before_stroops": 100000000000,
+      "balance_after_stroops": 100500000000,
+      "delta_stroops": 500000000
+    },
+    {
+      "name": "Bob",
+      "address": "GB3PGVUHDBWJ4ASYCC62DGDQPUEEMMU4Z6QIDJOSY2UPQVLGJBNUKVWW",
+      "weight": 1,
+      "amount_xlm": "25",
+      "stroops": 250000000,
+      "balance_before_stroops": 100000000000,
+      "balance_after_stroops": 100250000000,
+      "delta_stroops": 250000000
+    },
+    {
+      "name": "Carol",
+      "address": "GCRCVFULU4XM7BOBECE5RCKCD7NZB6APWUPAVBFG3TDCZ4TR6CB7YXBU",
+      "weight": 1,
+      "amount_xlm": "25",
+      "stroops": 250000000,
+      "balance_before_stroops": 100000000000,
+      "balance_after_stroops": 100250000000,
+      "delta_stroops": 250000000
+    }
+  ],
+  "sep7_links": {
+    "Alice": "web+stellar:pay?destination=GA4QQZBOPGBC6O5Y3PLFM7J6QQ6S2DDJGVMO3GW2K75XBVKDCRHIIBOE&amount=50&memo=OrbitSplit%20demo&memo_type=text&network_passphrase=Test%20SDF%20Network%20%3B%20September%202015",
+    "Bob": "web+stellar:pay?destination=GB3PGVUHDBWJ4ASYCC62DGDQPUEEMMU4Z6QIDJOSY2UPQVLGJBNUKVWW&amount=25&memo=OrbitSplit%20demo&memo_type=text&network_passphrase=Test%20SDF%20Network%20%3B%20September%202015",
+    "Carol": "web+stellar:pay?destination=GCRCVFULU4XM7BOBECE5RCKCD7NZB6APWUPAVBFG3TDCZ4TR6CB7YXBU&amount=25&memo=OrbitSplit%20demo&memo_type=text&network_passphrase=Test%20SDF%20Network%20%3B%20September%202015"
+  },
+  "explorer": "https://stellar.expert/explorer/testnet/tx/9acdbe38ccf36902138e445f923abb889b4262b6209df58e8ffe4b20f4f4b572"
+}

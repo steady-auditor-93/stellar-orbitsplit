@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# Secrets must never enter the repo; demo keys live outside it by design.
+keys.json
+*.secret

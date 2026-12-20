@@ -1,0 +1,24 @@
+Payer: GBKC7LR6FRUCWHFEMFG5VGKXPHARE2EIFD67FEYKTP5OFEEKRIAP3NKR
+Plan: split 100 XLM weighted 2:1:1
+  Alice        50 XLM  GA4QQZBOPGBC6O5Y3PLFM7J6QQ6S2DDJGVMO3GW2K75XBVKDCRHIIBOE
+  Bob          25 XLM  GB3PGVUHDBWJ4ASYCC62DGDQPUEEMMU4Z6QIDJOSY2UPQVLGJBNUKVWW
+  Carol        25 XLM  GCRCVFULU4XM7BOBECE5RCKCD7NZB6APWUPAVBFG3TDCZ4TR6CB7YXBU
+SEP-7 links:
+  Alice: web+stellar:pay?destination=GA4QQZBOPGBC6O5Y3PLFM7J6QQ6S2DDJGVMO3GW2K75XBVKDCRHIIBOE&amount=50&memo=OrbitSplit%20demo&memo_type=text&network_passphrase=Test%20SDF%20Network%20%3B%20September%202015
+  Bob: web+stellar:pay?destination=GB3PGVUHDBWJ4ASYCC62DGDQPUEEMMU4Z6QIDJOSY2UPQVLGJBNUKVWW&amount=25&memo=OrbitSplit%20demo&memo_type=text&network_passphrase=Test%20SDF%20Network%20%3B%20September%202015
+  Carol: web+stellar:pay?destination=GCRCVFULU4XM7BOBECE5RCKCD7NZB6APWUPAVBFG3TDCZ4TR6CB7YXBU&amount=25&memo=OrbitSplit%20demo&memo_type=text&network_passphrase=Test%20SDF%20Network%20%3B%20September%202015
+
+Funding accounts via Friendbot...
+  payer  funded=True  GBKC7LR6FRUCWHFEMFG5VGKXPHARE2EIFD67FEYKTP5OFEEKRIAP3NKR
+  alice  funded=True  GA4QQZBOPGBC6O5Y3PLFM7J6QQ6S2DDJGVMO3GW2K75XBVKDCRHIIBOE
+  bob    funded=True  GB3PGVUHDBWJ4ASYCC62DGDQPUEEMMU4Z6QIDJOSY2UPQVLGJBNUKVWW
+  carol  funded=True  GCRCVFULU4XM7BOBECE5RCKCD7NZB6APWUPAVBFG3TDCZ4TR6CB7YXBU
+
+Submitting one multi-operation payment transaction...
+  tx hash : 9acdbe38ccf36902138e445f923abb889b4262b6209df58e8ffe4b20f4f4b572
+  ledger  : 6346227
+  fee     : 300 stroops
+  verified: True
+
+Wrote settlement_report.md and settlement.json
+Explorer: https://stellar.expert/explorer/testnet/tx/9acdbe38ccf36902138e445f923abb889b4262b6209df58e8ffe4b20f4f4b572
